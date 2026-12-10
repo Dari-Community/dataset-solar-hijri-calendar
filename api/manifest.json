@@ -1,0 +1,20 @@
+{
+  "id": "solar-hijri-calendar",
+  "title": "تقویم هجری شمسی",
+  "description": "یک API عمومی و رایگان برای نام ماه‌ها، روزهای هفته و فصل‌های تقویم هجری شمسی به دری، پشتو و انگلیسی، همراه با تعداد روزها و تطبیق تقریبی با تقویم میلادی",
+  "updatedAt": "2026-12-11",
+  "sourceNote": "Month, weekday and season names compiled from public references on the Afghan Solar Hijri calendar; Pashto names and Gregorian alignment need native-speaker and official-calendar review. gregorianStart (MM-DD) is approximate and can shift by one day in some years. Weekday order follows the Afghan convention (Saturday first); Pashto weekday names mirror the Dari names.",
+  "count": 23,
+  "recordsKey": "entries",
+  "pageSize": 12,
+  "pages": [
+    {
+      "url": "./api/data/page-001.json",
+      "count": 12
+    },
+    {
+      "url": "./api/data/page-002.json",
+      "count": 11
+    }
+  ]
+}

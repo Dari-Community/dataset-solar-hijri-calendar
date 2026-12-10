@@ -1,0 +1,167 @@
+[
+  {
+    "id": "weekday-1",
+    "type": "weekday",
+    "order": 1,
+    "name": {
+      "fa": "شنبه",
+      "ps": "شنبه",
+      "en": "Saturday"
+    },
+    "iranName": null,
+    "days": null,
+    "leapYearDays": null,
+    "gregorianStart": null,
+    "season": null
+  },
+  {
+    "id": "weekday-2",
+    "type": "weekday",
+    "order": 2,
+    "name": {
+      "fa": "یکشنبه",
+      "ps": "یکشنبه",
+      "en": "Sunday"
+    },
+    "iranName": null,
+    "days": null,
+    "leapYearDays": null,
+    "gregorianStart": null,
+    "season": null
+  },
+  {
+    "id": "weekday-3",
+    "type": "weekday",
+    "order": 3,
+    "name": {
+      "fa": "دوشنبه",
+      "ps": "دوشنبه",
+      "en": "Monday"
+    },
+    "iranName": null,
+    "days": null,
+    "leapYearDays": null,
+    "gregorianStart": null,
+    "season": null
+  },
+  {
+    "id": "weekday-4",
+    "type": "weekday",
+    "order": 4,
+    "name": {
+      "fa": "سه‌شنبه",
+      "ps": "سه‌شنبه",
+      "en": "Tuesday"
+    },
+    "iranName": null,
+    "days": null,
+    "leapYearDays": null,
+    "gregorianStart": null,
+    "season": null
+  },
+  {
+    "id": "weekday-5",
+    "type": "weekday",
+    "order": 5,
+    "name": {
+      "fa": "چهارشنبه",
+      "ps": "چهارشنبه",
+      "en": "Wednesday"
+    },
+    "iranName": null,
+    "days": null,
+    "leapYearDays": null,
+    "gregorianStart": null,
+    "season": null
+  },
+  {
+    "id": "weekday-6",
+    "type": "weekday",
+    "order": 6,
+    "name": {
+      "fa": "پنجشنبه",
+      "ps": "پنجشنبه",
+      "en": "Thursday"
+    },
+    "iranName": null,
+    "days": null,
+    "leapYearDays": null,
+    "gregorianStart": null,
+    "season": null
+  },
+  {
+    "id": "weekday-7",
+    "type": "weekday",
+    "order": 7,
+    "name": {
+      "fa": "جمعه",
+      "ps": "جمعه",
+      "en": "Friday"
+    },
+    "iranName": null,
+    "days": null,
+    "leapYearDays": null,
+    "gregorianStart": null,
+    "season": null
+  },
+  {
+    "id": "season-1",
+    "type": "season",
+    "order": 1,
+    "name": {
+      "fa": "بهار",
+      "ps": "پسرلی",
+      "en": "Spring"
+    },
+    "iranName": null,
+    "days": null,
+    "leapYearDays": null,
+    "gregorianStart": null,
+    "season": null
+  },
+  {
+    "id": "season-2",
+    "type": "season",
+    "order": 2,
+    "name": {
+      "fa": "تابستان",
+      "ps": "اوړی",
+      "en": "Summer"
+    },
+    "iranName": null,
+    "days": null,
+    "leapYearDays": null,
+    "gregorianStart": null,
+    "season": null
+  },
+  {
+    "id": "season-3",
+    "type": "season",
+    "order": 3,
+    "name": {
+      "fa": "خزان",
+      "ps": "مني",
+      "en": "Autumn"
+    },
+    "iranName": null,
+    "days": null,
+    "leapYearDays": null,
+    "gregorianStart": null,
+    "season": null
+  },
+  {
+    "id": "season-4",
+    "type": "season",
+    "order": 4,
+    "name": {
+      "fa": "زمستان",
+      "ps": "ژمی",
+      "en": "Winter"
+    },
+    "iranName": null,
+    "days": null,
+    "leapYearDays": null,
+    "gregorianStart": null,
+    "season": null
+  }
+]

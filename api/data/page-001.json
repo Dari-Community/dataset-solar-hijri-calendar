@@ -1,0 +1,182 @@
+[
+  {
+    "id": "month-01",
+    "type": "month",
+    "order": 1,
+    "name": {
+      "fa": "حمل",
+      "ps": "وری",
+      "en": "Hamal"
+    },
+    "iranName": "فروردین",
+    "days": 31,
+    "leapYearDays": 31,
+    "gregorianStart": "03-21",
+    "season": "season-1"
+  },
+  {
+    "id": "month-02",
+    "type": "month",
+    "order": 2,
+    "name": {
+      "fa": "ثور",
+      "ps": "غويی",
+      "en": "Sawr"
+    },
+    "iranName": "اردیبهشت",
+    "days": 31,
+    "leapYearDays": 31,
+    "gregorianStart": "04-21",
+    "season": "season-1"
+  },
+  {
+    "id": "month-03",
+    "type": "month",
+    "order": 3,
+    "name": {
+      "fa": "جوزا",
+      "ps": "غبرګولی",
+      "en": "Jawza"
+    },
+    "iranName": "خرداد",
+    "days": 31,
+    "leapYearDays": 31,
+    "gregorianStart": "05-22",
+    "season": "season-1"
+  },
+  {
+    "id": "month-04",
+    "type": "month",
+    "order": 4,
+    "name": {
+      "fa": "سرطان",
+      "ps": "چنګاښ",
+      "en": "Saratan"
+    },
+    "iranName": "تیر",
+    "days": 31,
+    "leapYearDays": 31,
+    "gregorianStart": "06-22",
+    "season": "season-2"
+  },
+  {
+    "id": "month-05",
+    "type": "month",
+    "order": 5,
+    "name": {
+      "fa": "اسد",
+      "ps": "زمری",
+      "en": "Asad"
+    },
+    "iranName": "مرداد",
+    "days": 31,
+    "leapYearDays": 31,
+    "gregorianStart": "07-23",
+    "season": "season-2"
+  },
+  {
+    "id": "month-06",
+    "type": "month",
+    "order": 6,
+    "name": {
+      "fa": "سنبله",
+      "ps": "وږی",
+      "en": "Sunbula"
+    },
+    "iranName": "شهریور",
+    "days": 31,
+    "leapYearDays": 31,
+    "gregorianStart": "08-23",
+    "season": "season-2"
+  },
+  {
+    "id": "month-07",
+    "type": "month",
+    "order": 7,
+    "name": {
+      "fa": "میزان",
+      "ps": "تله",
+      "en": "Mizan"
+    },
+    "iranName": "مهر",
+    "days": 30,
+    "leapYearDays": 30,
+    "gregorianStart": "09-23",
+    "season": "season-3"
+  },
+  {
+    "id": "month-08",
+    "type": "month",
+    "order": 8,
+    "name": {
+      "fa": "عقرب",
+      "ps": "لړم",
+      "en": "Aqrab"
+    },
+    "iranName": "آبان",
+    "days": 30,
+    "leapYearDays": 30,
+    "gregorianStart": "10-23",
+    "season": "season-3"
+  },
+  {
+    "id": "month-09",
+    "type": "month",
+    "order": 9,
+    "name": {
+      "fa": "قوس",
+      "ps": "لیندۍ",
+      "en": "Qaws"
+    },
+    "iranName": "آذر",
+    "days": 30,
+    "leapYearDays": 30,
+    "gregorianStart": "11-22",
+    "season": "season-3"
+  },
+  {
+    "id": "month-10",
+    "type": "month",
+    "order": 10,
+    "name": {
+      "fa": "جدی",
+      "ps": "مرغومی",
+      "en": "Jadi"
+    },
+    "iranName": "دی",
+    "days": 30,
+    "leapYearDays": 30,
+    "gregorianStart": "12-22",
+    "season": "season-4"
+  },
+  {
+    "id": "month-11",
+    "type": "month",
+    "order": 11,
+    "name": {
+      "fa": "دلو",
+      "ps": "سلواغه",
+      "en": "Dalw"
+    },
+    "iranName": "بهمن",
+    "days": 30,
+    "leapYearDays": 30,
+    "gregorianStart": "01-21",
+    "season": "season-4"
+  },
+  {
+    "id": "month-12",
+    "type": "month",
+    "order": 12,
+    "name": {
+      "fa": "حوت",
+      "ps": "کب",
+      "en": "Hut"
+    },
+    "iranName": "اسفند",
+    "days": 29,
+    "leapYearDays": 30,
+    "gregorianStart": "02-20",
+    "season": "season-4"
+  }
+]
